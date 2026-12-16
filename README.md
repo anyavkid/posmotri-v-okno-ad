@@ -1,1 +1,1 @@
-https://github.com/anyavkid/posmotri-v-okno-ad.git
+https://github.com/anyavkid/posmotri-v-okno-ad
